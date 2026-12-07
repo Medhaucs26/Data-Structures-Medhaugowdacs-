@@ -13,3 +13,6 @@ Lab Programs list as uploaded
      6th Lab (b) Queue Program.c + Output.pdf
   7. 7th Lab Program.c + Output.pdf and
      7th Lab LeetCode challenge.c + Output.pdf
+  8. 8th Lab Program.c + Output.pdf
+  9. 9th Lab Program.c + Output.pdf and
+     9th Lab (b) Program.c + Output.pdf
