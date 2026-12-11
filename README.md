@@ -16,3 +16,4 @@ Lab Programs list as uploaded
   8. 8th Lab Program.c + Output.pdf
   9. 9th Lab Program.c + Output.pdf and
      9th Lab (b) Program.c + Output.pdf
+ 10. 10th Lab Program.c + Output.pdf
